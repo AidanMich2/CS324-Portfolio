@@ -1,0 +1,14 @@
+/* Nested steps in the play-test script: 1. → a. → i., as in the original doc. */
+.post-content ol ol { list-style-type: lower-alpha; }
+.post-content ol ol ol { list-style-type: lower-roman; }
+
+/* Keep screenshots inside the column and visually separated from text. */
+.post-content img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 6px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+}
