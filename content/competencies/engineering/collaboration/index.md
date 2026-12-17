@@ -15,3 +15,7 @@ draft: false
 3. Here is a code review of Sebastian’s client side prediction code. Within the review I asked if these changes were necessary considering the old networking system. I ended up actually reaching out in our weekly meeting and asking Sebastian about the commit so that he could explain it to me, and I could understand his logic.
 
 ![PR #142, prediction groundwork, with me as reviewer](prediction-pr.png)
+
+4. Initially we had created over 100 hundred different issues on our issue board. So one of the ways we collaborated was by going through the issues on the board, I was personally assigned numerous issues related to the making of the ship, and the ship features. Here are a few of the ones that I completed. The issue board helped us communicate a shared vision early on, but as we moved into future sprints, and were meeting regularly on the weekends we moved away from the board.
+
+![Table mapping my assigned issues to the code and PRs that implemented them](issues-to-prs.png)
