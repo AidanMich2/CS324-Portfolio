@@ -1,5 +1,7 @@
 # Software Design & Development Portfolio
 
+**Live site:** https://aidanmich2.github.io/CS324-Portfolio/
+
 Personal project portfolio for Software Design and Development (Fall 2026), built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme.
 
 ## Structure
